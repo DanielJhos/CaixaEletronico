@@ -1,0 +1,20 @@
+program EscalasoftProject;
+
+uses
+  Vcl.Forms,
+  uFormCaixaEletronico in 'scr\Forms\uFormCaixaEletronico.pas' {frmCaixaEletronico},
+  Models.Cedula in 'scr\Models\Models.Cedula.pas',
+  Intf.EstrategiaSaque in 'scr\Interfaces\Intf.EstrategiaSaque.pas',
+  Models.Inventario in 'scr\Models\Models.Inventario.pas',
+  Models.Conta in 'scr\Models\Models.Conta.pas',
+  Service.CaixaEletronico in 'scr\Service.CaixaEletronico.pas';
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.MainFormOnTaskbar := True;
+  Application.CreateForm(TfrmCaixaEletronico, frmCaixaEletronico);
+  ReportMemoryLeaksOnShutdown := True;
+  Application.Run;
+end.

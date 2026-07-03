@@ -1,0 +1,32 @@
+unit Service.LogArquivo;
+
+interface
+
+uses
+  Intf.Notificacao,
+  System.Classes,
+  System.SysUtils;
+
+type
+  TLogArquivoNotificacao = class(TInterfacedObject, INotificacao)
+  private
+    FArquivo: string;
+  public
+    constructor Create(const Arquivo: string);
+
+    procedure Notificar(const Mensagem: string);
+  end;
+
+implementation
+
+constructor TLogArquivoNotificacao.Create(const Arquivo: string);
+begin
+  FArquivo := Arquivo;
+end;
+
+procedure TLogArquivoNotificacao.Notificar(const Mensagem: string);
+begin
+
+end;
+
+end.

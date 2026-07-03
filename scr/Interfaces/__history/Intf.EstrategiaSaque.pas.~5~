@@ -1,0 +1,17 @@
+unit Intf.EstrategiaSaque;
+
+interface
+
+uses
+  Models.Cedula,
+  Models.Inventario,
+  System.Generics.Collections;
+
+type
+  IEstrategiaSaque = interface
+    function Calcular(const Inventario: TInventario; const Valor: Currency): TObjectList<TCedula>;
+  end;
+
+implementation
+
+end.

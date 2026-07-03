@@ -1,0 +1,25 @@
+unit Strategy.EstrategiaMenorQuantidade;
+
+interface
+
+uses
+  Models.Cedula,
+  Models.Inventario,
+  Intf.EstrategiaSaque,
+  System.Generics.Collections;
+
+type
+  TEstrategiaMenorQuantidade = class(TInterfacedObject, IEstrategiaSaque)
+  public
+    function CalcularSaque(const Inventario: TInventario; const Valor: Currency): TObjectList<TCedula>;
+  end;
+
+implementation
+
+function TEstrategiaMenorQuantidade.CalcularSaque(const Inventario: TInventario;
+  const Valor: Currency): TObjectList<TCedula>;
+begin
+  Result := TObjectList<TCedula>.Create(True);
+end;
+
+end.

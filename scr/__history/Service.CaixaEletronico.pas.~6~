@@ -1,0 +1,44 @@
+unit Service.CaixaEletronico;
+
+interface
+
+uses
+  Intf.EstrategiaSaque,
+  Models.Conta;
+
+type
+  TCaixaEletronico = class
+  public
+    procedure Sacar(const Conta: TConta; const Valor: Currency;
+      const Estrategia: IEstrategiaSaque): TObjectList<TCedula>;
+  end;
+
+implementation
+
+uses
+  Models.Cedula,
+  System.Generics.Collections;
+
+function TCaixaEletronico.Sacar(const Conta: TConta; const Valor: Currency; ]
+  const Estrategia: IEstrategiaSaque): TObjectList<TCedula>;
+var
+  Cedula: TCedula;
+begin
+  if Conta.saldo < Valor then
+    raise Exception.Create('Saldo insuficiente.');
+
+  Result := AEstrategia.CalcularSaque(FInventario, AValor);
+
+  if (Result = nil) or (Result.Count = 0) then
+    raise Exception.Create('Não foi possível realizar o saque.');
+
+  AConta.Saldo := AConta.Saldo - AValor;
+
+  for Cedula in Result do
+    FInventario.Descarregar(Cedula.Valor, Cedula.Quantidade);
+
+  // Questão 3
+  // Notificar('Saque realizado...');
+end;
+
+end.

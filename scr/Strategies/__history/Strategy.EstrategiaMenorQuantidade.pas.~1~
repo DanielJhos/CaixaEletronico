@@ -1,0 +1,16 @@
+unit Strategy.EstrategiaMenorQuantidade;
+
+interface
+
+uses
+  Intf.EstrategiaSaque;
+
+type
+  TEstrategiaMenorQuantidade = class(TInterfacedObject, IEstrategiaSaque)
+  public
+
+  end;
+
+implementation
+
+end.

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/07/01 19:36:21.000.985,=C:\Users\danie\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/01 19:43:03.000.735,E:\Escalasoft\uFormCaixaEletronico.pas=C:\Users\danie\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/01 19:43:03.000.735,E:\Escalasoft\uFormCaixaEletronico.dfm=C:\Users\danie\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/07/01 19:43:19.000.598,E:\Escalasoft\EscalasoftProject.dproj=C:\Users\danie\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/07/01 19:51:42.000.877,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/01 19:59:05.000.849,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/01 20:00:28.000.243,E:\Escalasoft\Unit1.pas=E:\Escalasoft\scr\Models\Models.Cedula.pas</Transaction>
+    <Transaction>2026/07/01 20:02:40.000.222,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/01 20:05:02.000.601,E:\Escalasoft\Unit1.pas=E:\Escalasoft\scr\Interfaces\Intf.EstrategiaSaque.pas</Transaction>
+    <Transaction>2026/07/01 20:07:31.000.647,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/01 20:07:43.000.627,E:\Escalasoft\Unit1.pas=E:\Escalasoft\scr\Models\Models.Inventario.pas</Transaction>
+    <Transaction>2026/07/01 20:17:48.000.039,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/01 20:23:24.000.386,E:\Escalasoft\Unit1.pas=E:\Escalasoft\scr\Models\Models.Conta.pas</Transaction>
+    <Transaction>2026/07/02 20:45:51.000.157,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 20:46:35.000.628,E:\Escalasoft\scr\Service.CaixaEletronico.pas=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:00:41.000.473,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:02:18.000.881,E:\Escalasoft\scr\Strategies\Strategy.EstrategiaMenorQuantidade.pas=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:32:40.000.265,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:33:03.000.955,E:\Escalasoft\scr\Strategies\Strategy.EstrategiaPreservarCedulasGrandes.pas=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:50:15.000.711,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:50:39.000.681,E:\Escalasoft\scr\Interfaces\Intf.Notificacao.pas=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:51:29.000.657,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:51:43.000.469,E:\Escalasoft\scr\Services\Service.Notificador.pas=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:58:07.000.140,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 21:58:33.000.748,E:\Escalasoft\Unit1.pas=E:\Escalasoft\scr\Utils\Utils.pas</Transaction>
+    <Transaction>2026/07/02 22:00:27.344,=E:\Escalasoft\Unit1.pas</Transaction>
+    <Transaction>2026/07/02 22:00:34.469,=E:\Escalasoft\Unit2.pas</Transaction>
+    <Transaction>2026/07/02 22:01:05.485,E:\Escalasoft\scr\Services\Service.LogArquivo.pas=E:\Escalasoft\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

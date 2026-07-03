@@ -1,0 +1,50 @@
+unit uFormCaixaEletronico;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, Vcl.Grids, Vcl.ExtCtrls, System.Generics.Collections,
+  Models.Conta;
+
+type
+  TfrmCaixaEletronico = class(TForm)
+    grpConta: TGroupBox;
+    btnEntrar: TButton;
+    edtConta: TEdit;
+    lblConta: TLabel;
+    lblSaldo: TLabel;
+    grpInventario: TGroupBox;
+    btnAtualizar: TButton;
+    btnCarregar: TButton;
+    btnDescarregar: TButton;
+    StringGrid1: TStringGrid;
+    grpLog: TGroupBox;
+    mmLog: TMemo;
+    grpSaque: TGroupBox;
+    btnSacar: TButton;
+    edtValor: TEdit;
+    lblValor: TLabel;
+    rgEstrategia: TRadioGroup;
+    pnlCaixaEletronico: TPanel;
+    procedure FormCreate(Sender: TObject);
+  private
+    FContas: TObjectList<TConta>;
+  public
+  end;
+
+var
+  frmCaixaEletronico: TfrmCaixaEletronico;
+
+implementation
+
+{$R *.dfm}
+
+procedure TfrmCaixaEletronico.FormCreate(Sender: TObject);
+var
+  Conta: TConta;
+begin
+
+end;
+
+end.

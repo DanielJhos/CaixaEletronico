@@ -1,0 +1,21 @@
+unit Strategy.EstrategiaPreservarCedulasGrandes;
+
+interface
+
+uses
+  Models.Cedula,
+  Models.Inventario,
+  Intf.EstrategiaSaque,
+  System.Generics.Collections;
+
+type
+  TEstrategiaPreservarCedulasGrandes = class(TInterfacedObject, IEstrategiaSaque)
+  private
+    function ScoreCedula(const Valor: Currency): Integer;
+  public
+    function CalcularSaque(const Inventario: TInventario; const Valor: Currency): TObjectList<TCedula>;
+  end;
+
+implementation
+
+end.

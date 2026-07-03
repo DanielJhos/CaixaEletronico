@@ -1,0 +1,88 @@
+unit uFormCaixaEletronico;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, Vcl.Grids, Vcl.ExtCtrls, System.Generics.Collections,
+  Models.Conta;
+
+type
+  TfrmCaixaEletronico = class(TForm)
+    grpConta: TGroupBox;
+    btnEntrar: TButton;
+    edtConta: TEdit;
+    lblConta: TLabel;
+    lblSaldo: TLabel;
+    grpInventario: TGroupBox;
+    btnAtualizar: TButton;
+    btnCarregar: TButton;
+    btnDescarregar: TButton;
+    StringGrid1: TStringGrid;
+    grpLog: TGroupBox;
+    mmLog: TMemo;
+    grpSaque: TGroupBox;
+    btnSacar: TButton;
+    edtValor: TEdit;
+    lblValor: TLabel;
+    rgEstrategia: TRadioGroup;
+    pnlCaixaEletronico: TPanel;
+    procedure FormCreate(Sender: TObject);
+    procedure FormDestroy(Sender: TObject);
+    procedure btnEntrarClick(Sender: TObject);
+  private
+    FContas: TObjectList<TConta>;
+    FContaAtual: TConta;
+  public
+  end;
+
+var
+  frmCaixaEletronico: TfrmCaixaEletronico;
+
+implementation
+
+{$R *.dfm}
+
+procedure TfrmCaixaEletronico.btnEntrarClick(Sender: TObject);
+var
+  Conta: TConta;
+begin
+  FContaAtual := nil;
+
+  for Conta in FContas do
+  begin
+    if Conta.Id = StrToInt(edtConta.Text) then
+    begin
+      FContaAtual := Conta;
+      Break;
+    end;
+  end;
+
+  if Assigned(FContaAtual) then
+    lblSaldo.Caption := FormatCurr('R$ #,##0.00', FContaAtual.Saldo)
+  else
+    ShowMessage('Conta não encontrada.');
+end;
+
+procedure TfrmCaixaEletronico.FormCreate(Sender: TObject);
+var
+  Conta: TConta;
+begin
+  FContas := TObjectList<TConta>.Create(True);
+
+  Conta := TConta.Create;
+  Conta.id := 1;
+  Conta.saldo := 1000;
+  FContas.Add(Conta);
+
+  Conta := TConta.Create;
+  Conta.id := 2;
+  Conta.saldo := 500;
+  FContas.Add(Conta);
+end;
+procedure TfrmCaixaEletronico.FormDestroy(Sender: TObject);
+begin
+  FContas.Free;
+end;
+
+end.
